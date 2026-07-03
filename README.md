@@ -6,6 +6,22 @@ My work sits at the intersection of product engineering, agent systems, client o
 
 ## Current Focus
 
+```mermaid
+flowchart TD
+  Apex["Apex Radius"]
+  AI["AI operating systems"]
+  Revenue["Revenue infrastructure"]
+  Automation["Production automation"]
+  Clients["Client revenue systems"]
+  Secure["Secure tooling"]
+
+  Apex --> AI
+  Apex --> Revenue
+  Apex --> Automation
+  Revenue --> Clients
+  Automation --> Secure
+```
+
 - Apex Radius: AI operating systems, revenue infrastructure, and production automation
 - Client revenue systems: intake, automation, dashboards, commerce, and service workflows
 - Product infrastructure: deployment paths, observability, secure local tooling, and repeatable launch systems
@@ -23,3 +39,9 @@ My work sits at the intersection of product engineering, agent systems, client o
 
 - Apex Radius: https://www.apexradius.io
 - GitHub organization: https://github.com/apexradius
+
+## Start Here
+
+For Apex Radius code, start with the organization repos under `apexradius`. This profile repo is
+only the public GitHub profile surface; product docs and operating manuals live in the repos that
+own the work.
