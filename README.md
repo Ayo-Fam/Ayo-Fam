@@ -45,7 +45,3 @@ flowchart TD
 For Apex Radius code, start with the organization repos under `apexradius`. This profile repo is
 only the public GitHub profile surface; product docs and operating manuals live in the repos that
 own the work.
-
-## Local verification
-
-See [E.D.I.T.H. checks](docs/EDITH.md) for local setup and pull request verification.
